@@ -1,0 +1,88 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import "./components.css";
+@import "./colors.css";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--cream);
+  height: 100vh;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+section {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--white);
+}
+
+.img-perfume {
+  width: 100%;
+}
+
+.content {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.price {
+  display: flex;
+  gap: 1rem;
+}
+
+.price-one {
+  color: var(--green-500);
+}
+
+.price-two {
+  color: var(--grey);
+  text-decoration: line-through;
+}
+
+button {
+  padding: 16px 32px;
+  background-color: var(--green-500);
+  border: 0px solid #979797;
+  border-radius: 0.5rem;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+button p {
+  color: var(--white);
+}
+
+@media (width > 768px) {
+  section {
+    width: 600px;
+    flex-direction: row;
+  }
+
+  .content {
+    gap: 32px;
+    justify-content: space-between;
+  }
+
+  .img-perfume {
+    width: 300px;
+    height: 100%;
+  }
+}
